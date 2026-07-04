@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book My Slot | Professional Booking Platform</title>
+    <meta
+      name="description"
+      content="Book professional slots across turf, doctor consultations, and premium services in one platform."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="navbar">
+        <a class="brand" href="#">Book<span>MySlot</span></a>
+        <div class="nav-links">
+          <a href="#services">Services</a>
+          <a href="#book">Book</a>
+          <a href="#about">About</a>
+        </div>
+        <a class="nav-btn" href="#book">Book Now</a>
+      </nav>
+
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="eyebrow">Professional booking platform</p>
+          <h1>Reserve your next slot in minutes.</h1>
+          <p class="hero-copy">
+            Manage turf bookings, doctor appointments, and other premium services from a single elegant platform.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#book">Start Booking</a>
+            <a class="btn btn-secondary" href="#services">Explore Services</a>
+          </div>
+          <ul class="highlights">
+            <li>Instant confirmation</li>
+            <li>Trusted providers</li>
+            <li>Easy rescheduling</li>
+          </ul>
+        </div>
+
+        <div class="hero-card">
+          <h3>Why businesses choose us</h3>
+          <ul>
+            <li>Modern booking experience</li>
+            <li>Flexible time slots</li>
+            <li>Secure customer data</li>
+            <li>Responsive support</li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="stats">
+        <div>
+          <strong>10k+</strong>
+          <span>Slots booked</span>
+        </div>
+        <div>
+          <strong>98%</strong>
+          <span>Customer satisfaction</span>
+        </div>
+        <div>
+          <strong>24/7</strong>
+          <span>Support access</span>
+        </div>
+      </section>
+
+      <section id="services" class="services">
+        <div class="section-heading">
+          <p class="eyebrow">Our services</p>
+          <h2>Flexible booking for every industry</h2>
+          <p>
+            Choose from curated categories designed to help customers reserve time with ease.
+          </p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card">
+            <h3>Turf Booking</h3>
+            <p>Reserve football, cricket, or multi-sport grounds for matches and practice sessions.</p>
+            <ul>
+              <li>Hourly and full-day options</li>
+              <li>Live availability</li>
+              <li>Instant confirmation</li>
+            </ul>
+            <a href="#book" class="text-link">Book turf slot</a>
+          </article>
+
+          <article class="service-card">
+            <h3>Doctor Consultation</h3>
+            <p>Book appointments with specialists and clinics for in-person or virtual visits.</p>
+            <ul>
+              <li>Verified doctors</li>
+              <li>Reminder notifications</li>
+              <li>Easy reschedule</li>
+            </ul>
+            <a href="#book" class="text-link">Book consultation</a>
+          </article>
+
+          <article class="service-card">
+            <h3>Other Premium Services</h3>
+            <p>Perfect for salons, fitness classes, coaching, and other professional services.</p>
+            <ul>
+              <li>Custom time slots</li>
+              <li>Multi-service categories</li>
+              <li>Professional workflow</li>
+            </ul>
+            <a href="#book" class="text-link">Explore services</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="about">
+        <div>
+          <p class="eyebrow">Why BookMySlot</p>
+          <h2>Built to look professional and work smoothly.</h2>
+          <p>
+            We combine a polished booking experience with practical tools for service providers and customers alike.
+          </p>
+        </div>
+        <div class="about-points">
+          <div>Simple scheduling</div>
+          <div>Professional layout</div>
+          <div>Scalable for any industry</div>
+        </div>
+      </section>
+
+      <section id="book" class="booking-section">
+        <div class="booking-info">
+          <p class="eyebrow">Reserve now</p>
+          <h2>Plan your slot with confidence.</h2>
+          <p>
+            Select a service category, pick your preferred date and time, and confirm your booking instantly.
+          </p>
+        </div>
+
+        <form id="booking-form" class="booking-form">
+          <label>
+            Service
+            <select id="service" required>
+              <option value="">Choose a service</option>
+              <option value="Turf Booking">Turf Booking</option>
+              <option value="Doctor Consultation">Doctor Consultation</option>
+              <option value="Other Service">Other Service</option>
+            </select>
+          </label>
+
+          <label>
+            Name
+            <input type="text" id="name" placeholder="Your full name" required />
+          </label>
+
+          <label>
+            Email
+            <input type="email" id="email" placeholder="you@example.com" required />
+          </label>
+
+          <label>
+            Date
+            <input type="date" id="date" required />
+          </label>
+
+          <label>
+            Time
+            <select id="time" required>
+              <option value="">Select time</option>
+              <option value="09:00">09:00</option>
+              <option value="11:00">11:00</option>
+              <option value="14:00">14:00</option>
+              <option value="16:00">16:00</option>
+              <option value="19:00">19:00</option>
+            </select>
+          </label>
+
+          <button type="submit" class="btn btn-primary full-width">Confirm Booking</button>
+          <p id="form-message" class="form-message" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 BookMySlot. Professional booking made simple.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
